@@ -16,3 +16,23 @@ venv/
 # IDE
 .vscode/
 .idea/
+
+
+# Secret keys
+institution_keys.json
+
+# Python cache
+__pycache__/
+*.py[cod]
+
+# Pytest cache
+.pytest_cache/
+
+# Virtual environments
+.venv/
+venv/
+
+# IDE
+.vscode/
+.idea/
+
