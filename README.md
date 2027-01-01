@@ -106,3 +106,19 @@ This project is an educational simulation and is not intended for production hea
 
 Student project – Security and Privacy  
 Ferhat Abbas University Sétif 1
+
+
+
+
+
+
+
+
+
+// How to run the project 
+git clone https://github.com/fergagchahinez-gif/Security_and_priavacy_project-.git
+cd Security_and_priavacy_project-
+python -m pip install -r requirements.txt
+python main.py
+// tests
+python -m pytest --import-mode=importlib -v
